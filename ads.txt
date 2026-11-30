@@ -81,157 +81,107 @@ fatchillimedia.com, 96856532, DIRECT
 #Pubmatic
 pubmatic.com, 162024, DIRECT, 5d62403b186f2ace
 
-#Performax
-33across.com, 0010b00002cGp2AAAS, RESELLER, bbea06d9c4d2853c
-adform.com, 1794, RESELLER
-adform.com, 1794, DIRECT
-adyoulike.com, b4bf4fdd9b0b915f746f6747ff432bde, RESELLER
-adyoulike.com, b4bf4fdd9b0b915f746f6747ff432bde, RESELLER, 4ad745ead2958bf7
-aol.com, 58905, RESELLER, e1a5b5b6e3255540
-appnexus.com, 1019, RESELLER, f5ab79cb980f11d1
-appnexus.com, 11284, RESELLER, f5ab79cb980f11d1
-appnexus.com, 13099, RESELLER
-appnexus.com, 1356, RESELLER, f5ab79cb980f11d1
-appnexus.com, 3703, RESELLER, f5ab79cb980f11d1
-axonix.com, 57264, RESELLER
-axonix.com, 57264, RESELLER, bc385f2b4a87b721
-contextweb.com, 560288, RESELLER, 89ff185a4c4e857c
-contextweb.com, 563115, RESELLER, 89ff185a4c4e857c
-criteo.com, B-061573, DIRECT, 9fac4a4a87c2a44f
-criteo.com, B-061573, RESELLER, 9fac4a4a87c2a44f
-criteo.com, B-066086, DIRECT, 9fac4a4a87c2a44f
-criteo.com, B-066086, RESELLER, 9fac4a4a87c2a44f
-districtm.io, 101760, RESELLER, 3fd707be9c4527c3
-EMXDGT.com, 1759, RESELLER, 1e1d41537f7cad7f
-freewheel.tv, 20393, RESELLER
-freewheel.tv, 24377, RESELLER
-google.com, pub-3375315304218610, DIRECT, f08c47fec0942fa0
-google.com, pub-3375315304218610, RESELLER, f08c47fec0942fa0
-google.com, pub-3405003263881884, RESELLER, f08c47fec0942fa0
-google.com, pub-3769010358500643, RESELLER, f08c47fec0942fa0
-google.com, pub-5074983905023987, DIRECT, f08c47fec0942fa0
-google.com, pub-5074983905023987, RESELLER, f08c47fec0942fa0
-google.com, pub-7439041255533808, RESELLER, f08c47fec0942fa0
-google.com, pub-9086626727264087, RESELLER, f08c47fec0942fa0
-google.com, pub-9985346289855124, DIRECT, f08c47fec0942fa0
-google.com, pub-9985346289855124, RESELLER, f08c47fec0942fa0
-indexexchange.com, 198485, DIRECT, 50b1c356f2c5c8fc
-indexexchange.com, 198485, RESELLER, 50b1c356f2c5c8fc
-indexexchange.com, 198741, DIRECT, 50b1c356f2c5c8fc
-indexexchange.com, 198741, RESELLER, 50b1c356f2c5c8fc
-lemmatechnologies.com, 399, RESELLER, 7829010c5bebd1fb
-lemmatechnologies.com, 399, RESELLER, 7829010c5bebd1fb #LEMMA
-lijit.com, 244287, RESELLER, fafdf38b16bf6b2b
-loopme.com, 5679, RESELLER, 6c8d5f95897a5a3b
-Media.net, 8CU1T6N33, DIRECT
-Media.net, 8CU1T6N33, RESELLER
-Media.net, 8CUUKSCXM, DIRECT
-Media.net, 8CUUKSCXM, RESELLER
-onetag.com, 5d49f482552c9b6, RESELLER
-onetag.com, 756f59c90a44ec3, DIRECT
+# Performax-26.11.2026
 onetag.com, 756f59c90a44ec3, RESELLER
 onetag.com, 756f59c90a44ec3-OB, RESELLER
-onetag.com, 756f59c90a44ec3-OB, DIRECT
-openx.com, 537100188, RESELLER, 6a698e2ec38604c6
-openx.com, 537149888, RESELLER, 6a698e2ec38604c6
-openx.com, 537145117, RESELLER, 6a698e2ec38604c6
-openx.com, 538959099, RESELLER, 6a698e2ec38604c6
-openx.com, 541194812, RESELLER, 6a698e2ec38604c6
-openx.com, 541194812, DIRECT, 6a698e2ec38604c6
-openx.com, 542510992, DIRECT, 6a698e2ec38604c6
-openx.com, 542510992, RESELLER, 6a698e2ec38604c6
-openx.com, 544023160, DIRECT, 6a698e2ec38604c6
-openx.com, 544023160, RESELLER, 6a698e2ec38604c6
-performax.cz, 266, DIRECT
-pubmatic.com, 137711, RESELLER, 5d62403b186f2ace
-pubmatic.com, 154037, RESELLER, 5d62403b186f2ace
-pubmatic.com, 156077, RESELLER, 5d62403b186f2ace
-pubmatic.com, 156212, RESELLER, 5d62403b186f2ace
-pubmatic.com, 156439, RESELLER, 5d62403b186f2ace
-pubmatic.com, 159463, RESELLER, 5d62403b186f2ace
-pubmatic.com, 159945, RESELLER, 5d62403b186f2ace
-pubmatic.com, 159945, DIRECT, 5d62403b186f2ace
-pubmatic.com, 159961, RESELLER, 5d62403b186f2ace
-pubmatic.com, 160126, RESELLER, 5d62403b186f2ace
-pubmatic.com, 160642, DIRECT, 5d62403b186f2ace
-pubmatic.com, 160642, RESELLER, 5d62403b186f2ace
-pubmatic.com, 49307, RESELLER, 5d62403b186f2ace
-pubnative.net, 1006576, RESELLER, d641df8625486a7b
-rhythmone.com, 2564526802, RESELLER, a670c89d4a324e47
-rhythmone.com, 3611299104, RESELLER
-rubiconproject.com, 11006, RESELLER, 0bfd66d529a55807
-rubiconproject.com, 16114, RESELLER, 0bfd66d529a55807
-rubiconproject.com, 19396, RESELLER, 0bfd66d529a55807
-rubiconproject.com, 24376, DIRECT, 0bfd66d529a55807
-rubiconproject.com, 24376, RESELLER, 0bfd66d529a55807
-rubiconproject.com, 24378, DIRECT, 0bfd66d529a55807
-rubiconproject.com, 24378, RESELLER, 0bfd66d529a55807
-rubiconproject.com, 26800, RESELLER, 0bfd66d529a55807
-sharethrough.com, OAW69Fon, RESELLER, d53b998a7bd4ecd2
-smaato.com, 1100044045, RESELLER, 07bcf65f187117b4
-smartadserver.com, 3691, RESELLER
-smartadserver.com, 3691-OB, RESELLER, 060d053dcf45cbf3
-smartadserver.com, 4111, RESELLER
-sonobi.com, 83729e979b, RESELLER
-teads.tv, 19831, DIRECT, 15a9c44f6d26cbe1
-teads.tv, 19831, RESELLER, 15a9c44f6d26cbe1
-teads.tv, 27843, RESELLER, 15a9c44f6d26cbe1
-teads.tv, 27843, DIRECT, 15a9c44f6d26cbe1
-themediagrid.com, OV47CW, DIRECT, 35d5010d7789b49d
-ubmatic.com, 161593, RESELLER, 5d62403b186f2ace
-xad.com, 958, RESELLER, 81cbf0a75a5e0e9a
-yahoo.com, 58905, RESELLER, e1a5b5b6e3255540
-verve.com, 15503, RESELLER, 0c8f5958fc2d6270
-voxexchange.io, 6667ea247bc72f0dacc1c675, RESELLER
-themediagrid.com, OV47CW, RESELLER, 35d5010d7789b49d
-pubmatic.com, 162747, RESELLER, 5d62403b186f2ace
-wpartner.pl, 518, DIRECT
-appnexus.com, 11284, DIRECT, f5ab79cb980f11d1
-triplelift.com, 13636, RESELLER, 6c33edb13117fd86
-google.com, pub-4008388001417152, DIRECT, f08c47fec0942fa0
-adform.com, 3080, DIRECT, 9f5210a2f0999e32
-onetag.com, 75ff55d79486d71-OB, DIRECT
-onetag.com, 75ff55d79486d71, DIRECT
-video.unrulymedia.com, 586616193, RESELLER
-rhebus.works, 5252004478, RESELLER
-rubiconproject.com, 25942, RESELLER, 0bfd66d529a55807
-connectad.io, 440, RESELLER, 85ac85a30c93b3e5
-triplelift.com, 13636-EB, RESELLER, 6c33edb13117fd86
-video.unrulymedia.com, 2564526802, RESELLER, 6f752381ad5ec0e5
-smartadserver.com, 3827-OB, RESELLER, 060d053dcf45cbf3
-indexexchange.com, 205444, RESELLER, 50b1c356f2c5c8fc
-wpartner.pl, 22444050393, DIRECT
-google.com, pub-9086626727264087, DIRECT, f08c47fec0942fa0
-smartadserver.com, 4756, RESELLER
-google.com, pub-3405003263881884, DIRECT, f08c47fec0942fa0
+appnexus.com, 13099, RESELLER
 pubmatic.com, 161593, RESELLER, 5d62403b186f2ace
-google.com, pub-1285341764115322, DIRECT, f08c47fec0942fa0
-google.com, pub-2263612067088920, DIRECT, f08c47fec0942fa0
-sharethrough.com, 3827-OB, RESELLER, 060d053dcf45cbf3
-onetag.com, 75ff55d79486d71-OB, RESELLER
-themediagrid.com, 1A2OKI, RESELLER, 9fac4a4a87c2a44f
-sharethrough.com, 4756, RESELLER, 060d053dcf45cbf3
-indexexchange.com, 187476, RESELLER
-google.com, pub-2375491021526371, DIRECT, f08c47fec0942fa0
-google.com, pub-1285341764115322, DIRECT, f08c47fec0942fa0
-wpartner.pl, 22444050393, RESELLER
-pubmatic.com, 157216, RESELLER, 5d62403b186f2ace
-google.com, pub-9963389496542741, DIRECT, f08c47fec0942fa0
-onetag.com, 75ff55d79486d71, RESELLER
-sharethrough.com, 7MMsjxFz, RESELLER, d53b998a7bd4ecd2
-appnexus.com, 3457, RESELLER, f5ab79cb980f11d1
-openx.com, 540233831, RESELLER
-rubiconproject.com, 19094, RESELLER
-google.com, pub-2263612067088920, DIRECT, f08c47fec0942fa0
-rtbhouse.com, XNEdtxheGMSt, RESELLER, 4f3b94578e85950c
-sharethrough.com, 3691-OB, RESELLER, 060d053dcf45cbf3
-rtbhouse.com, MOHizF7XNW5Z9uDnZ2xv, DIRECT, 4f3b94578e85950c
-triplelift.com, 12507, RESELLER
+rubiconproject.com, 11006, RESELLER, 0bfd66d529a55807
+video.unrulymedia.com, 586616193, RESELLER
+connectad.io, 440, RESELLER, 85ac85a30c93b3e5
+adform.com, 768, RESELLER, 9f5210a2f0999e32
+rubiconproject.com, 26800, RESELLER, 0bfd66d529a55807
+openx.com, 537145117, RESELLER, 6a698e2ec38604c6
+openx.com, 542510992, RESELLER, 6a698e2ec38604c6
+openx.com, 541194812, RESELLER, 6a698e2ec38604c6
+appnexus.com, 11284, RESELLER, f5ab79cb980f11d1
+appnexus.com, 6974, RESELLER, f5ab79cb980f11d1
+pubmatic.com, 159961, RESELLER, 5d62403b186f2ace
+pubmatic.com, 163635, RESELLER, 5d62403b186f2ace
+google.com, pub-2127466377868208, RESELLER, f08c47fec0942fa0
+adform.com, 2950, RESELLER, 9f5210a2f0999e32
+adform.com, 2700, RESELLER, 9f5210a2f0999e32
+adform.com, 3304, RESELLER, 9f5210a2f0999e32
+themediagrid.com, QIPWAE, RESELLER, 35d5010d7789b49d
+wpartner.pl, 537, RESELLER
+teads.tv, 27843, RESELLER, 15a9c44f6d26cbe1
+adform.com, 1794, RESELLER
+pubmatic.com, 159945, RESELLER, 5d62403b186f2ace
+pubmatic.com, 160642, RESELLER, 5d62403b186f2ace
+google.com, pub-4008388001417152, RESELLER, f08c47fec0942fa0
+google.com, pub-9985346289855124, RESELLER, f08c47fec0942fa0
+google.com, pub-1285341764115322, RESELLER, f08c47fec0942fa0
+google.com, pub-2263612067088920, RESELLER, f08c47fec0942fa0
+google.com, pub-8539658618929646, RESELLER, f08c47fec0942fa0
+smartadserver.com, 3691, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 3691-OB, RESELLER, 060d053dcf45cbf3
 sharethrough.com, 3691, RESELLER, 060d053dcf45cbf3
-improvedigital.com, 2942, RESELLER
-amxrtb.com, 272486324, DIRECT
+sharethrough.com, 3691-OB, RESELLER, 060d053dcf45cbf3
+pubmatic.com, 156439, RESELLER, 5d62403b186f2ace
+pubmatic.com, 154037, RESELLER, 5d62403b186f2ace
+rubiconproject.com, 16114, RESELLER, 0bfd66d529a55807
+openx.com, 537149888, RESELLER, 6a698e2ec38604c6
+appnexus.com, 3703, RESELLER, f5ab79cb980f11d1
+loopme.com, 5679, RESELLER, 6c8d5f95897a5a3b
+xad.com, 958, RESELLER, 81cbf0a75a5e0e9a
+smaato.com, 1100044045, RESELLER, 07bcf65f187117b4
+pubnative.net, 1006576, RESELLER, d641df8625486a7b
+verve.com, 15503, RESELLER, 0c8f5958fc2d6270
+adyoulike.com, b4bf4fdd9b0b915f746f6747ff432bde, RESELLER, 4ad745ead2958bf7
+admanmedia.com, 43, RESELLER
+contextweb.com, 560288, RESELLER, 89ff185a4c4e857c
+contextweb.com, 563115, RESELLER, 89ff185a4c4e857c
+rubiconproject.com, 24378, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 24376, RESELLER, 0bfd66d529a55807
+wpartner.pl, 518, RESELLER
+smartadserver.com, 4756, RESELLER
+video.unrulymedia.com, 2564526802, RESELLER
+sharethrough.com, OAW69Fon, RESELLER, d53b998a7bd4ecd2
+axonix.com, 57264, RESELLER
+smartadserver.com, 3827-OB, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 4756, RESELLER, 060d053dcf45cbf3
+sharethrough.com, 3827-OB, RESELLER, 060d053dcf45cbf3
+google.com, pub-5443361439335742, RESELLER, f08c47fec0942fa0
+appnexus.com, 3457, RESELLER, f5ab79cb980f11d1
+pubmatic.com, 157216, RESELLER, 5d62403b186f2ace
+pubmatic.com, 162747, RESELLER, 5d62403b186f2ace
+openx.com, 540233831, RESELLER
+indexexchange.com, 187476, RESELLER
+indexexchange.com, 205444, RESELLER, 50b1c356f2c5c8fc
+rubiconproject.com, 19094, RESELLER
+triplelift.com, 13636, RESELLER, 6c33edb13117fd86
+triplelift.com, 13636-EB, RESELLER, 6c33edb13117fd86
+onetag.com, 75ff55d79486d71, RESELLER
+onetag.com, 75ff55d79486d71-OB, RESELLER
+yahoo.com, 58905, RESELLER, e1a5b5b6e3255540
+smartadserver.com, 4111, RESELLER
+sharethrough.com, 7MMsjxFz, RESELLER, d53b998a7bd4ecd2
+smartadserver.com, 4342, RESELLER
+wpartner.pl, 22444050393, RESELLER
 adform.com, 3080, RESELLER, 9f5210a2f0999e32
-rtbhouse.com, ENUKLjDLTQWWCHHHsXs9, DIRECT, 4f3b94578e85950c
+rubiconproject.com, 25942, RESELLER, 0bfd66d529a55807
+richaudience.com, l4JhADYwsX, RESELLER
+pubmatic.com, 81564, RESELLER, 5d62403b186f2ace
+rubiconproject.com, 13510, RESELLER
+smartadserver.com, 2640, RESELLER
+appnexus.com, 8233, RESELLER
+themediagrid.com, 1A2OKI, RESELLER, 9fac4a4a87c2a44f
+rtbhouse.com, XNEdtxheGMSt, RESELLER, 4f3b94578e85950c
+themediagrid.com, OV47CW, RESELLER, 35d5010d7789b49d
+pubmatic.com, 168313, RESELLER, 5d62403b186f2ace
+improvedigital.com, 2887, RESELLER
+rtbhouse.com, ENUKLjDLTQWWCHHHsXs9, RESELLER, 4f3b94578e85950c
+rtbhouse.com, MOHizF7XNW5Z9uDnZ2xv, RESELLER, 4f3b94578e85950c
+amxrtb.com, 272486324, RESELLER
+improvedigital.com, 2942, RESELLER
+appnexus.com, 12290, RESELLER
+openx.com, 559680764, RESELLER
+pubmatic.com, 161527, RESELLER
+rubiconproject.com, 23844, RESELLER
+smartadserver.com, 3056, RESELLER
+adform.com, 2865, RESELLER
+triplelift.com, 12507, RESELLER
+performax.cz, 266, DIRECT
 
 #Stroeer
 stroeer.com,  17438, DIRECT
@@ -296,7 +246,7 @@ cpex.cz, 011, DIRECT
 pubmatic.com, 168313, RESELLER, 5d62403b186f2ace
 rtbhouse.com, w6O8SDnYNMT7Cb6AHGZf, DIRECT, 4f3b94578e85950c
 
-#R2B2-ads.txt-v2.39.2
+#R2B2-ads.txt-v2.40.0
 r2b2.cz, 69, DIRECT
 r2b2.cz, 6735, DIRECT
 r2b2.cz, 3, DIRECT
@@ -309,8 +259,11 @@ r2b2.cz, 7, DIRECT
 r2b2.cz, 367, DIRECT
 r2b2.cz, 7591, DIRECT
 r2b2.cz, 8, DIRECT
+r2b2.cz, 7737, DIRECT
+r2b2.cz, 7859, DIRECT
 r2b2.cz, 691, DIRECT
 r2b2.cz, 7691, DIRECT
+r2b2.cz, 7843, DIRECT
 r2b2.io, 69, DIRECT
 r2b2.io, 6735, DIRECT
 r2b2.io, 3, DIRECT
@@ -323,10 +276,13 @@ r2b2.io, 7, DIRECT
 r2b2.io, 367, DIRECT
 r2b2.io, 7591, DIRECT
 r2b2.io, 8, DIRECT
+r2b2.io, 7737, DIRECT
+r2b2.io, 7859, DIRECT
 r2b2.io, 691, DIRECT
 r2b2.io, 7691, DIRECT
-adform.com, 811, RESELLER
-adform.com, 1099, RESELLER
+r2b2.io, 7843, DIRECT
+adform.com, 811, RESELLER, 9f5210a2f0999e32
+adform.com, 1099, RESELLER, 9f5210a2f0999e32
 google.com, pub-6070985156043962, RESELLER, f08c47fec0942fa0
 themediagrid.com, VU352P, DIRECT, 9fac4a4a87c2a44f
 smartadserver.com, 2910, RESELLER, 060d053dcf45cbf3
@@ -343,7 +299,7 @@ loopme.com, 5679, RESELLER, 6c8d5f95897a5a3b
 smaato.com, 1100044045, RESELLER, 07bcf65f187117b4
 pubnative.net, 1006576, RESELLER, d641df8625486a7b
 verve.com, 15503, RESELLER, 0c8f5958fc2d6270
-adform.com, 768, RESELLER
+adform.com, 768, RESELLER, 9f5210a2f0999e32
 appnexus.com, 1019, RESELLER, f5ab79cb980f11d1
 connectad.io, 13, RESELLER, 85ac85a30c93b3e5
 lijit.com, 244287, RESELLER, fafdf38b16bf6b2b
@@ -366,12 +322,13 @@ appnexus.com, 11327, DIRECT, f5ab79cb980f11d1
 appnexus.com, 16049, DIRECT, f5ab79cb980f11d1
 rubiconproject.com, 21794, RESELLER, 0bfd66d529a55807
 onetag.com, 589715a03c07472, DIRECT
-appnexus.com, 13099, RESELLER
+appnexus.com, 13099, RESELLER, f5ab79cb980f11d1
 pubmatic.com, 161593, RESELLER, 5d62403b186f2ace
 33across.com, 0015a00002oUk4aAAC, RESELLER, bbea06d9c4d2853c
 adagio.io, 1089, RESELLER
 admanmedia.com, 43, RESELLER
 appnexus.com, 10239, RESELLER, f5ab79cb980f11d1
+appnexus.com, 13099, RESELLER
 appnexus.com, 15941, RESELLER
 conversantmedia.com, 100141, RESELLER
 freewheel.tv, 1568036, RESELLER
@@ -395,18 +352,16 @@ triplelift.com, 13482, RESELLER, 6c33edb13117fd86
 video.unrulymedia.com, 2564526802, RESELLER
 video.unrulymedia.com, 5672421953199218469, RESELLER
 adform.com, 3354, RESELLER, 9f5210a2f0999e32
-adform.com, 2865, RESELLER
-appnexus.com, 12290, RESELLER, f5ab79cb980f11d1
-appnexus.com, 9393, RESELLER, f5ab79cb980f11d1
-openx.com, 559680764, RESELLER, 6a698e2ec38604c6
-rubiconproject.com, 23844, RESELLER, 0bfd66d529a55807
-smartadserver.com, 3056, RESELLER, 060d053dcf45cbf3
-pubmatic.com, 161527, RESELLER, 5d62403b186f2ace
-pubmatic.com, 158355, RESELLER, 5d62403b186f2ace
-lijit.com, 260380, RESELLER, fafdf38b16bf6b2b
-appnexus.com, 11924, RESELLER, f5ab79cb980f11d1
 amxrtb.com, 105199603, DIRECT
+pubmatic.com, 161527, RESELLER, 5d62403b186f2ace
+rubiconproject.com, 23844, RESELLER, 0bfd66d529a55807
 appnexus.com, 11786, RESELLER
+openx.com, 559680764, RESELLER, 6a698e2ec38604c6
+appnexus.com, 12290, RESELLER, f5ab79cb980f11d1
+triplelift.com, 12507, RESELLER
+sharethrough.com, 3056, RESELLER, d53b998a7bd4ecd2
+smartadserver.com, 3056, RESELLER, 060d053dcf45cbf3
+adform.com, 2865, RESELLER
 pubmatic.com, 156307, RESELLER, 5d62403b186f2ace
 appnexus.com, 3364, RESELLER
 indexexchange.com, 183756, RESELLER
@@ -466,6 +421,7 @@ toponad.com, 16719c20554a4f, RESELLER, 1d49fe424a1a456d
 wpartner.pl, 441, DIRECT
 connectad.io, 20, DIRECT
 connectad.io, 355, RESELLER, 85ac85a30c93b3e5
+adform.com, 768, RESELLER
 appnexus.com, 8738, RESELLER, f5ab79cb980f11d1
 appnexus.com, 1356, RESELLER, f5ab79cb980f11d1
 sovrn.com, 244287, DIRECT, fafdf38b16bf6b2b
@@ -510,6 +466,7 @@ yoc.com, 5526, DIRECT
 contextweb.com, 560288, RESELLER, 89ff185a4c4e857c
 152media.info, 152M330, DIRECT
 appnexus.com, 3153, RESELLER, f5ab79cb980f11d1
+appnexus.com, 11924, RESELLER, f5ab79cb980f11d1
 onetag.com, 5adb88524e24e50, RESELLER
 wpartner.pl, 22444050393, DIRECT
 yoc.com, 5879, DIRECT
@@ -552,7 +509,7 @@ onetag.com, 7cd9d7c7c13ff36, RESELLER
 media.net, 8CUTQ396X, DIRECT, 818f58666cabc936
 smaato.com, 1100059563, RESELLER, 07bcf65f187117b4
 rubiconproject.com, 19396, RESELLER, 0bfd66d529a55807
-amxrtb.com, 105199704, DIRECT
+amxrtb.com, 105199704, DIRECT, 3adbe8d09f15cf6c
 sharethrough.com, a6a34444, RESELLER, d53b998a7bd4ecd2
 videoheroes.tv, 212716, RESELLER, 064bc410192443d8
 pubmatic.com, 163635, RESELLER, 5d62403b186f2ace
@@ -563,16 +520,32 @@ wpartner.pl, 537, DIRECT
 mgid.com, 965672, DIRECT, d4c29acad76ce94f
 google.com, pub-2441454515104767, RESELLER, f08c47fec0942fa0
 improvedigital.com, 2218, RESELLER
-rtbhouse.com, Iisv9S9dbhzd8ZDSrrAp, DIRECT, 4f3b94578e85950c
-rtbhouse.com, ld4gYgkks5k893TY8lGe, DIRECT, 4f3b94578e85950c
+rtbhouse.com, Iisv9S9dbhzd8ZDSrrAp, RESELLER, 4f3b94578e85950c
+rtbhouse.com, ld4gYgkks5k893TY8lGe, RESELLER, 4f3b94578e85950c
+rtbhouse.com, K2eZa01RsqETviwk6AyY, RESELLER, 4f3b94578e85950c
+vidgyor.com, 22464, RESELLER
+google.com, pub-8863191426564274, RESELLER, f08c47fec0942fa0
+rwadx.com, rw209mtasduinzgsxqpriqyfejxvmubnylu63e2356c0a23b, RESELLER
+readwhere.digital, rd891fiofzktecyodvubtsyqhutsincexqe63e23569bf264, RESELLER
+google.com, pub-6070398767421094, RESELLER, f08c47fec0942fa0
+google.com, pub-2561470205289901, RESELLER, f08c47fec0942fa0
+adsolut.in, 18612, DIRECT
+google.com, pub-8584156348842922, RESELLER, f08c47fec0942fa0
+incrementx.com, 100199, DIRECT, 8728b7e97e589da4
+google.com, pub-3977122154505186, RESELLER, f08c47fec0942fa0
+playstream.media, 3650, DIRECT
+google.com, pub-4586415728471297, RESELLER, f08c47fec0942fa0
 richaudience.com, FtHKdmncf9, RESELLER
+appnexus.com, 8233, RESELLER, f5ab79cb980f11d1
 pubmatic.com, 156538, RESELLER, 5d62403b186f2ace
-adform.com, 1942, RESELLER
-lijit.com, 249425, RESELLER
+rubiconproject.com, 13510, RESELLER, 0bfd66d529a55807
+adform.com, 1942, RESELLER, 9f5210a2f0999e32
+lijit.com, 249425, RESELLER, fafdf38b16bf6b2b
 google.com, pub-4673227357197067, RESELLER, f08c47fec0942fa0
+smartadserver.com, 2640, RESELLER, 060d053dcf45cbf3
 adyoulike.com, f1dfbb7f133fbdb25c96e7d85a5e628b, RESELLER
 onetag.com, 8d4b087143c49f0, RESELLER
-amxrtb.com, 105199794, RESELLER
+amxrtb.com, 105199794, RESELLER, 3adbe8d09f15cf6c
 smartadserver.com, 1999, RESELLER, 060d053dcf45cbf3
 conversantmedia.com, 100989, RESELLER, 03113cd04947736d
 rubiconproject.com, 11726, RESELLER, 0bfd66d529a55807
