@@ -1,5 +1,5 @@
-/* Version: G_02 - 12.12. 2026 - 04:59:00 */
-var imHbGenSource = "G_02|12.12.2026|04:59:00";
+/* Version: G_02 - 12.12. 2026 - 05:59:02 */
+var imHbGenSource = "G_02|12.12.2026|05:59:02";
 var imHbExchangeRateCNB = { 
 };
 
