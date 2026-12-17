@@ -1,5 +1,5 @@
-/* Version: G_03_aws - 17.12. 2026 - 11:10:02 */
-var imHbGenSource = "G_03_aws|17.12.2026|11:10:02";
+/* Version: G_03_aws - 17.12. 2026 - 12:10:01 */
+var imHbGenSource = "G_03_aws|17.12.2026|12:10:01";
 var imHbExchangeRateCNB = { 
 "AUD": 14.661,"BRL": 3.975,"CNY": 3.413,"DKK": 3.280,"EUR": 24.520,"PHP": 35.768,"HKD": 2.924,"INR": 24.870,"IDR": 1.245,"ISK": 17.950,"ILS": 6.768,"JPY": 14.136,"ZAR": 1.295,"CAD": 15.860,"KRW": 1.694,"HUF": 6.671,"MYR": 5.478,"MXN": 1.153,"XDR": 30.463,"NOK": 2.264,"NZD": 12.224,"PLN": 5.485,"RON": 4.585,"SGD": 17.581,"SEK": 2.156,"CHF": 26.289,"THB": 67.353,"TRY": 44.668,"USD": 22.904,"GBP": 29.234};
 var dealIdsPercent = { 
